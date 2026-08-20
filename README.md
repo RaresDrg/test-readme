@@ -1,7 +1,44 @@
-<h1 align='center'>MoneyGuard</h1>
+<h1 align='center'>Junior Full-Stack Web Developer</h1>
 <br>
- 
-<div align='center'>
+
+<h2>About me</h2>
+<div>
+  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+  <span>
+    Hi, I'm Rares Dragan — a full‑stack web developer focused on building modern and reliable web applications. I began my journey with a course that gave me a solid foundation in both frontend and backend concepts. Since then, I've continued to grow through hands‑on projects, constant learning, and a commitment to improving with every line of code.
+  </span>
+</div>
+<br>
+
+
+
+
+<h2>About me</h2>
+<div>
+  <p>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👋</span>
+    <span>
+       Hi, I'm Rares Dragan — an enthusiastic <b>full-stack developer</b> with a passion for crafting engaging and meaningful web experiences.
+    </span>
+  </p>
+  <p>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👣</span>
+    <span>
+      I started my IT journey by completing a course that gave me a solid understanding of both the visual and server‑side aspects of web applications.
+    </span>
+  </p>
+  <p>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🚀</span>
+    <span>
+      From there, I've kept pushing forward — building projects, exploring new technologies, and growing with every line of code.
+    </span> 
+  </p>
+</div>
+<br>
+
+<h2>🛠️ Hard Skills</h2>
+<div>
+  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
   <picture>
     <img src="https://res.cloudinary.com/db73szjbz/image/upload/html-icon" height="35" />
   </picture>
@@ -29,109 +66,80 @@
   <picture>
     <img src="https://res.cloudinary.com/db73szjbz/image/upload/mongo.db-icon" height="35" />
   </picture>
-  <picture>
-    <img src="https://res.cloudinary.com/db73szjbz/image/upload/swagger-icon" height="35" />
-  </picture>
-  <picture>
-    <img src="https://res.cloudinary.com/db73szjbz/image/upload/postman-icon" height="35" />
-  </picture>
-  <picture>
-    <img src="https://res.cloudinary.com/db73szjbz/image/upload/cloudinary-icon" height="35" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/db73szjbz/image/upload/resend-icon-white">
-    <source media="(prefers-color-scheme: light)" srcset="https://res.cloudinary.com/db73szjbz/image/upload/resend-icon-black">
-    <img src="https://res.cloudinary.com/db73szjbz/image/upload/resend-icon-black" height="35">
-  </picture>
-  <picture>
-    <img src="https://res.cloudinary.com/db73szjbz/image/upload/uptime.robot-icon" height="35" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-white">
-    <source media="(prefers-color-scheme: light)" srcset="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-black">
-    <img src="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-black" height="35">
-  </picture>
 </div>
 <br>
 
-<h2>Project Links</h2>
-<ul>
-  <li>
-    <a href="https://moneyguard-pc7y.onrender.com">Live App</a>
-  </li>
-  <li>
-    <a href="https://moneyguard-server.onrender.com/api-docs">API Docs</a>
-  </li>
-  <li>
-    <a href="https://github.com/RaresDrg/MoneyGuard/tree/main/client#frontend-documentation">Frontend Documentation</a>
-  </li>
-  <li>
-    <a href="https://github.com/RaresDrg/MoneyGuard/tree/main/server#backend-documentation">Backend Documentation</a>
-  </li>
-</ul>
-
-<h2>Description</h2>
+<h2>🌟 Soft Skills</h2>
 <div>
-  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-  <b>MoneyGuard</b>
+  <div>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✨</span>
+    <b><i>Communication</i></b> 
+    <span>—</span>
+    <span>
+      clearly expressing thoughts and actively listening to understand others' perspectives.
+    </span>
+  </div>
+  <div>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✨</span>
+    <b><i>Teamwork</i></b>
+    <span>—</span>
+    <span>
+      collaborating effectively within a team, providing support and ensuring empathetic interactions.
+    </span>
+  </div>
+  <div>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✨</span>
+    <b><i>Problem-Solving</i></b>
+    <span>—</span>
+    <span>
+      seeing challenges as opportunities for growth and approaching them with determination.
+    </span>
+  </div>
+  <div>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✨</span>
+    <b><i>Attention to Detail</i></b>
+    <span>—</span>
+    <span>
+      carefully inspecting tasks to maintain the highest standards of quality and accuracy.
+    </span>
+  </div>
+  <div>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✨</span>
+    <b><i>Organized</i></b>
+    <span>—</span>
+    <span>
+      meticulously structuring work processes to ensure efficiency and timeliness in task completion.
+    </span>
+  </div>
+</div>
+<br>
+
+<h2>📁 Projects</h2>
+<div>
+  <div>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◾</span>
+    <a href="https://github.com/RaresDrg/MoneyGuard"><b>MoneyGuard</b></a>
+    <span>—</span>
+    <span>React, TypeScript, Node.js, Express, MongoDB</span>
+  </div>
+</div>
+<br>
+
+<h2>🔍 Career Aspirations</h2>
+<div>
+  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
   <span>
-    is a full‑stack application that helps users keep their personal budgeting simple and organized. Its clean and modern interface provides a smooth experience for tracking daily transactions, understanding spending behavior, and staying updated on the current account balance.
+    I’m ready to take the next step in my career by joining a company where I can contribute my skills and help build high‑quality products alongside a team that values collaboration and mutual respect.
   </span>
 </div>
-
-<h2>Features</h2>
-<ul>
-  <li>
-    <b>User Authentication</b>
-    <span>—</span>
-    <span>
-      account creation, secure login, and optional Google authentication for quick access.
-    </span>
-  </li>
-  <li>
-    <b>Password Recovery</b>
-    <span>—</span>
-    <span>
-       easy password reset through a secure email recovery link.
-    </span>
-  </li>
-  <li>
-    <b>Transaction Management</b>
-    <span>—</span>
-    <span>
-      adding, editing, and deleting transactions directly from the dashboard.
-    </span>
-  </li>
-  <li>
-    <b>Real‑Time Balance</b>
-    <span>—</span>
-    <span>
-      automatic balance updates triggered by any transaction change.
-    </span>
-  </li>
-  <li>
-    <b>Spending Insights</b>
-    <span>—</span>
-    <span>
-      expense breakdown by selected time interval, with category distribution and financial totals.
-    </span>
-  </li>
-  <li>
-    <b>Currency Conversion</b>
-    <span>—</span>
-    <span>
-      instant conversion of foreign amounts into USD, using daily‑updated exchange rates.
-    </span>
-  </li>
-</ul>
 <br>
 
-<div align="center">
-  <a href="https://moneyguard-pc7y.onrender.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/db73szjbz/image/upload/moneyguard-logo">
-      <source media="(prefers-color-scheme: light)" srcset="https://res.cloudinary.com/db73szjbz/image/upload/moneyguard-logo-gradient">
-      <img src="https://res.cloudinary.com/db73szjbz/image/upload/moneyguard-logo-gradient" height="60">
-    </picture>
-  </a>
+<h2>📞 Let's Connect</h2>
+<div>
+  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+  <span>
+    You can find all my contact links here
+  </span>
+  <span>—</span>
+  <a href="https://linktr.ee/Rares_Dragan"><b>https://linktr.ee/Rares_Dragan</b></a> 
 </div>
