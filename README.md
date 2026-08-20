@@ -63,10 +63,10 @@
     <a href="https://moneyguard-server.onrender.com/api-docs">API Docs</a>
   </li>
   <li>
-    <a href="https://github.com/RaresDrg/MoneyGuard/tree/main/client">Frontend Documentation</a>
+    <a href="https://github.com/RaresDrg/MoneyGuard/tree/main/client#frontend-documentation">Frontend Documentation</a>
   </li>
   <li>
-    <a href="https://github.com/RaresDrg/MoneyGuard/tree/main/server">Backend Documentation</a>
+    <a href="https://github.com/RaresDrg/MoneyGuard/tree/main/server#backend-documentation">Backend Documentation</a>
   </li>
 </ul>
 
