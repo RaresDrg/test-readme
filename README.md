@@ -10,32 +10,6 @@
 </div>
 <br>
 
-
-
-
-<h2>About me</h2>
-<div>
-  <p>
-    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👋</span>
-    <span>
-       Hi, I'm Rares Dragan — an enthusiastic <b>full-stack developer</b> with a passion for crafting engaging and meaningful web experiences.
-    </span>
-  </p>
-  <p>
-    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👣</span>
-    <span>
-      I started my IT journey by completing a course that gave me a solid understanding of both the visual and server‑side aspects of web applications.
-    </span>
-  </p>
-  <p>
-    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🚀</span>
-    <span>
-      From there, I've kept pushing forward — building projects, exploring new technologies, and growing with every line of code.
-    </span> 
-  </p>
-</div>
-<br>
-
 <h2>🛠️ Hard Skills</h2>
 <div>
   <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
