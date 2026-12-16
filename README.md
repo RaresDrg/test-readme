@@ -135,7 +135,7 @@
     <a href="https://taskpro-client.onrender.com">Live App</a>
   </li>
   <li>
-    <a href="https://taskpro-server-j7e2.onrender.com/api-docs">API Docs — Swagger</a>
+    <a href="https://taskpro-server-j7e2.onrender.com/api-docs">API Docs - Swagger</a>
   </li>
   <li>
     <a href="https://github.com/RaresDrg/TaskPro/tree/main/client#frontend-documentation">Frontend Documentation</a>
