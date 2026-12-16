@@ -86,6 +86,7 @@
     <img
       src="https://res.cloudinary.com/db73szjbz/image/upload/vitest-icon"
       height="35"
+      width="35"
       alt="Vitest"
       title="Vitest"
     />
@@ -94,6 +95,7 @@
     <img
       src="https://res.cloudinary.com/db73szjbz/image/upload/sentry-icon"
       height="35"
+      width="35"
       alt="Sentry"
       title="Sentry"
     />
