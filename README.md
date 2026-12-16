@@ -119,15 +119,7 @@
   </picture>
   <picture>
     <img 
-      src="https://res.cloudinary.com/db73szjbz/image/upload/render-icon" 
-      height="35"
-      alt="Render"
-      title="Render"
-    />
-  </picture> 
-  <picture>
-    <img 
-      src="https://res.cloudinary.com/db73szjbz/image/upload/render_cfmyat" 
+      src="https://res.cloudinary.com/db73szjbz/image/upload/353535_xx5xch" 
       height="35"
       alt="Render"
       title="Render"
