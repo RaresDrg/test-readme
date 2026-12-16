@@ -102,8 +102,9 @@
   </picture>
   <picture>
     <img
-      src="https://res.cloudinary.com/db73szjbz/image/upload/cloudinary-icon"
+      src="https://res.cloudinary.com/db73szjbz/image/upload/cloudinary-new-icon"
       height="35"
+      width="45"
       alt="Cloudinary"
       title="Cloudinary"
     />
