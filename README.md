@@ -115,16 +115,8 @@
     />
   </picture>
   <picture>
-    <source 
-      media="(prefers-color-scheme: dark)" 
-      srcset="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-white"
-    />
-    <source 
-      media="(prefers-color-scheme: light)" 
-      srcset="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-black"
-    />
     <img 
-      src="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-black" 
+      src="https://res.cloudinary.com/db73szjbz/image/upload/render-icon" 
       height="35"
       alt="Render"
       title="Render"
