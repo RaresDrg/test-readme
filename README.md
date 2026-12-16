@@ -100,14 +100,6 @@
   </picture>
   <picture>
     <img
-      src="https://res.cloudinary.com/db73szjbz/image/upload/sentry-logo_svgstack_com_51441797439282_o1pxvn"
-      height="35"
-      alt="Sentry"
-      title="Sentry"
-    />
-  </picture>
-  <picture>
-    <img
       src="https://res.cloudinary.com/db73szjbz/image/upload/cloudinary-icon"
       height="35"
       alt="Cloudinary"
