@@ -59,14 +59,8 @@
     />
   </picture>
   <picture>
-    <source 
-      media="(prefers-color-scheme: dark)" 
-      srcset="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon-white"
-    >
-    <source 
-      media="(prefers-color-scheme: light)" 
-      srcset="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon-black"
-    >
+    <source media="(prefers-color-scheme: light)" srcset="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon-black">
+    <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon-white">
     <img 
       src="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon-black" 
       height="35"
