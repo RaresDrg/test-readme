@@ -120,7 +120,8 @@
   <picture>
     <img 
       src="https://res.cloudinary.com/db73szjbz/image/upload/353535_xx5xch" 
-      height="30"
+      height="33"
+      align="top"
       alt="Render"
       title="Render"
     />
