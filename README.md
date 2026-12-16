@@ -122,4 +122,12 @@
       title="Render"
     />
   </picture> 
+  <picture>
+    <img 
+      src="https://res.cloudinary.com/db73szjbz/image/upload/render_cfmyat" 
+      height="35"
+      alt="Render"
+      title="Render"
+    />
+  </picture> 
 </div>
