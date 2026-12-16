@@ -7,7 +7,7 @@
       src="https://res.cloudinary.com/db73szjbz/image/upload/html-icon"
       height="35"
       alt="HTML"
-      title="HTML" 
+      title="HTML"
     />
   </picture>
   <picture>
@@ -60,7 +60,7 @@
   </picture>
   <picture>
     <img 
-      src="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon"  
+      src="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon"
       height="35"
       alt="Express.js"
       title="Express.js" 
@@ -119,7 +119,7 @@
   </picture>
   <picture>
     <img 
-      src="https://res.cloudinary.com/db73szjbz/image/upload/353535_xx5xch" 
+      src="https://res.cloudinary.com/db73szjbz/image/upload/render-new-icon" 
       height="33"
       align="top"
       alt="Render"
