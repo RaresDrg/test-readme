@@ -135,7 +135,7 @@
     <a href="https://taskpro-client.onrender.com">Live App</a>
   </li>
   <li>
-    <a href="https://taskpro-server-j7e2.onrender.com/api-docs">API Docs</a>
+    <a href="https://taskpro-server-j7e2.onrender.com/api-docs">API Docs — Swagger</a>
   </li>
   <li>
     <a href="https://github.com/RaresDrg/TaskPro/tree/main/client#frontend-documentation">Frontend Documentation</a>
@@ -144,3 +144,13 @@
     <a href="https://github.com/RaresDrg/TaskPro/tree/main/server#backend-documentation">Backend Documentation</a>
   </li>
 </ul>
+<br>
+
+<h2>Description</h2>
+<div>
+  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+  <b>TaskPro</b>
+  <span>
+    is a full-stack Kanban application designed to bring clarity and structure to everyday workflows. Inspired by tools like Trello and Jira, it provides an intuitive way to organize projects, manage tasks, and track progress, helping users stay productive and keep deadlines in view.
+  </span>
+</div>
