@@ -121,5 +121,5 @@
       alt="Render"
       title="Render"
     />
-  </picture>
+  </picture> 
 </div>
