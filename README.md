@@ -44,22 +44,18 @@
     alt="Node.js"
     title="Node.js" 
   />
-  <picture>
-    <source 
-      media="(prefers-color-scheme: dark)" 
-      srcset="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon-white"
-    >
-    <source 
-      media="(prefers-color-scheme: light)" 
-      srcset="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon-black"
-    >
-    <img
-      src="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon-black"
-      height="35"
-      alt="Express.js"
-      title="Express.js"
-    />
-  </picture>
+  <img
+    src="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon-white#gh-dark-mode-only"
+    height="35"
+    alt="Express.js"
+    title="Express.js"
+  />
+  <img
+    src="https://res.cloudinary.com/db73szjbz/image/upload/express.js-icon-black#gh-light-mode-only"
+    height="35"
+    alt="Express.js"
+    title="Express.js"
+  />
   <img
     src="https://res.cloudinary.com/db73szjbz/image/upload/mongo.db-icon"
     height="35"
@@ -96,20 +92,16 @@
     alt="UptimeRobot"
     title="UptimeRobot"
   />
-  <picture>
-    <source 
-      media="(prefers-color-scheme: dark)" 
-      srcset="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-white"
-    >
-    <source 
-      media="(prefers-color-scheme: light)" 
-      srcset="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-black"
-    >
-    <img
-      src="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-black"
-      height="35"
-      alt="Render"
-      title="Render"
-    />
-  </picture>
+  <img
+    src="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-white#gh-dark-mode-only"
+    height="35"
+    alt="Render"
+    title="Render"
+  />
+  <img
+    src="https://res.cloudinary.com/db73szjbz/image/upload/render-icon-black#gh-light-mode-only"
+    height="35"
+    alt="Render"
+    title="Render"
+  />
 </div>
