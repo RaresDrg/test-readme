@@ -127,7 +127,7 @@
     />
   </picture> 
 </div>
-<br>
+<!-- <br> -->
 
 <h2>Project Links</h2>
 <ul>
@@ -144,10 +144,3 @@
     <a href="https://github.com/RaresDrg/TaskPro/tree/main/server#backend-documentation">Backend Documentation</a>
   </li>
 </ul>
-
-## Project Links
-
-- [Live App](https://taskpro-client.onrender.com)
-- [API Docs](https://taskpro-server-j7e2.onrender.com/api-docs)
-- [Frontend Documentation](client/README.md)
-- [Backend Documentation](server/README.md)
