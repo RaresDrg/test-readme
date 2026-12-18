@@ -253,3 +253,17 @@
     </picture>
   </a>
 </div>
+<br>
+
+<div align="center">
+  <a href="https://taskpro-client.onrender.com">
+    <picture>
+      <img
+        src="https://res.cloudinary.com/db73szjbz/image/upload/logo_9_nw6uem"
+        height="60"
+        alt="Logo"
+        title="Live app"
+      />
+    </picture>
+  </a>
+</div>
