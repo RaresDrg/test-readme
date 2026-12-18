@@ -154,3 +154,71 @@
     is a full-stack Kanban application designed to bring clarity and structure to everyday workflows. Inspired by tools like Trello and Jira, it provides an intuitive way to organize projects, manage tasks, and track progress, helping users stay productive and keep deadlines in view.
   </span>
 </div>
+<br>
+
+<h2>Features</h2>
+<ul>
+  <li>
+    <b>User Authentication</b>
+    <span>—</span>
+    <span>
+      account creation, secure login, and optional Google authentication for quick access
+    </span>
+  </li>
+  <li>
+    <b>Password Recovery</b>
+    <span>—</span>
+    <span>
+      easy password reset through a one-time recovery link delivered by email
+    </span>
+  </li>
+  <li>
+    <b>Project Management</b>
+    <span>—</span>
+    <span>
+      structured project workspaces built on boards that can be created, edited, and deleted
+    </span>
+  </li>
+  <li>
+    <b>Task Organization</b>
+    <span>—</span>
+    <span>
+      a board divided into customizable columns, with cards containing task details
+    </span>
+  </li>
+  <li>
+    <b>Drag and Drop</b>
+    <span>—</span>
+    <span>
+      card movement between columns, keeping task status in sync with real progress
+    </span>
+  </li>
+  <li>
+    <b>Priority Filtering</b>
+    <span>—</span>
+    <span>
+      in-board view narrowed to the tasks that match the selected priority level
+    </span>
+  </li>
+  <li>
+    <b>Profile Update</b>
+    <span>—</span>
+    <span>
+      editable account details, including name, email, and an optional profile picture
+    </span>
+  </li>
+  <li>
+    <b>Theme Selection</b>
+    <span>—</span>
+    <span>
+      three available themes: light, dark, and violet, for a personalized app appearance
+    </span>
+  </li>
+  <li>
+    <b>Customer Support</b>
+    <span>—</span>
+    <span>
+      issue reporting to the support team, with assistance available via email
+    </span>
+  </li>
+</ul>
