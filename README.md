@@ -222,3 +222,19 @@
     </span>
   </li>
 </ul>
+<hr>
+<br>
+<br>
+
+<div align="center">
+  <a href="https://taskpro-client.onrender.com">
+    <picture>
+      <img
+        src="https://res.cloudinary.com/db73szjbz/image/upload/taskpro-logo"
+        height="60"
+        alt="Logo"
+        title="Live app"
+      />
+    </picture>
+  </a>
+</div>
