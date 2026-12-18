@@ -230,7 +230,7 @@
   <a href="https://taskpro-client.onrender.com">
     <picture>
       <img
-        src="https://res.cloudinary.com/db73szjbz/image/upload/taskpro-logo"
+        src="https://res.cloudinary.com/db73szjbz/image/upload/logo_6_ywu2wj"
         height="60"
         alt="Logo"
         title="Live app"
