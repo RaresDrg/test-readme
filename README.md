@@ -130,20 +130,22 @@
 <br>
 
 <h2>Project Links</h2>
-<ul>
-  <li>
-    <a href="https://taskpro-client.onrender.com">Live App</a>
-  </li>
-  <li>
-    <a href="https://taskpro-server-j7e2.onrender.com/api-docs">API Docs</a>
-  </li>
-  <li>
-    <a href="https://github.com/RaresDrg/TaskPro/tree/main/client#frontend-documentation">Frontend Documentation</a>
-  </li>
-  <li>
-    <a href="https://github.com/RaresDrg/TaskPro/tree/main/server#backend-documentation">Backend Documentation</a>
-  </li>
-</ul>
+<div>
+  <ul>
+    <li>
+      <a href="https://taskpro-client.onrender.com">Live App</a>
+    </li>
+    <li>
+      <a href="https://taskpro-server-j7e2.onrender.com/api-docs">API Docs</a>
+    </li>
+    <li>
+      <a href="https://github.com/RaresDrg/TaskPro/tree/main/client#frontend-documentation">Frontend Documentation</a>
+    </li>
+    <li>
+      <a href="https://github.com/RaresDrg/TaskPro/tree/main/server#backend-documentation">Backend Documentation</a>
+    </li>
+  </ul>
+</div>
 <br>
 
 <h2>Description</h2>
