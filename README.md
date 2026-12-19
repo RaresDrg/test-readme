@@ -129,41 +129,6 @@
 </div>
 <br>
 
-
-<h2>Project Links</h2>
-<div>
-  <div>
-    <span>&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;</span>
-    <a 
-      href="https://taskpro-client.onrender.com">
-      Live App
-    </a>
-  </div>
-  <div>
-    <span>&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;</span>
-    <a 
-      href="https://taskpro-server-j7e2.onrender.com/api-docs">
-      API Docs
-    </a>
-  </div>
-  <div>
-    <span>&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;</span>
-    <a 
-      href="https://github.com/RaresDrg/TaskPro/tree/main/client#frontend-documentation">
-      Frontend Documentation
-    </a>  
-  </div>
-  <div>
-    <span>&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;</span>
-    <a 
-      href="https://github.com/RaresDrg/TaskPro/tree/main/server#backend-documentation">
-      Backend Documentation
-    </a>
-  </div>
-</div>
-
-
-
 <h2>Project Links</h2>
 <ul>
   <li>
