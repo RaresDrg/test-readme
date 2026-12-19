@@ -144,7 +144,6 @@
     <a href="https://github.com/RaresDrg/TaskPro/tree/main/server#backend-documentation">Backend Documentation</a>
   </li>
 </ul>
-<br>
 
 <h2>Description</h2>
 <div>
@@ -154,7 +153,6 @@
     is a full-stack Kanban application designed to bring clarity and structure to everyday workflows. Inspired by tools like Trello and Jira, it provides an intuitive way to organize projects, manage tasks, and track progress, helping users stay productive and keep deadlines in view.
   </span>
 </div>
-<br>
 
 <h2>Features</h2>
 <ul>
