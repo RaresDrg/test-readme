@@ -230,7 +230,7 @@
     <picture>
       <img
         src="https://res.cloudinary.com/db73szjbz/image/upload/taskpro-readme-logo"
-        height="60"
+        height="50"
         alt="TaskPro logo"
         title="Live app"
       />
