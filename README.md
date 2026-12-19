@@ -129,6 +129,25 @@
 </div>
 <br>
 
+
+<h2>Project Links</h2>
+<div>
+  <div>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+    <a href="https://taskpro-client.onrender.com">Live App</a>
+  </div>
+  <div>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;</span>
+    <a href="https://taskpro-client.onrender.com">Live App</a>
+  </div>
+  <div>
+    <span>&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <a href="https://taskpro-client.onrender.com">Live App</a>
+  </div>
+</div>
+
+
+
 <h2>Project Links</h2>
 <ul>
   <li>
@@ -224,35 +243,6 @@
 </ul>
 <hr>
 <br>
-<br>
-
-<div align="center">
-  <a href="https://taskpro-client.onrender.com">
-    <picture>
-      <img
-        src="https://res.cloudinary.com/db73szjbz/image/upload/logo_7_m1385s"
-        height="60"
-        alt="Logo"
-        title="Live app"
-      />
-    </picture>
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <a href="https://taskpro-client.onrender.com">
-    <picture>
-      <img
-        src="https://res.cloudinary.com/db73szjbz/image/upload/logo_8_dlrjr3"
-        height="60"
-        alt="Logo"
-        title="Live app"
-      />
-    </picture>
-  </a>
-</div>
 <br>
 
 <div align="center">
