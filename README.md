@@ -1,5 +1,5 @@
 <h1 align="center">TaskPro</h1>
-<!-- <br> -->
+<br>
 
 <div align="center">
   <picture>
