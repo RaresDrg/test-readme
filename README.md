@@ -15,9 +15,9 @@
     Render — hosting for the frontend as a static site
   </li>
   <li>
-    Reverse proxy — all <code>/api/*</code> requests forwarded to the backend, keeping communication same-origin
+    Reverse proxy — all <code>/api/*</code> requests forwarded to the backend to keep communication same-origin
   </li>
   <li>
-    SPA fallback — all non-API routes rewritten to <code>/index.html</code>, letting the app handle client-side routing
+    SPA fallback — all non-API routes rewritten to <code>/index.html</code> to let the app handle client-side routing
   </li>
 </ul>
