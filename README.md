@@ -59,9 +59,9 @@
     Protected routes — pages available only to authenticated users, with a redirect guard sending unauthenticated users to the login page
   </li>
   <li>
-    Shared layout — common interface elements defined once and reused across pages
+    Shared layout — a common structure used across multiple pages through nested routes
   </li>
   <li>
-    Fallback route — any unmatched path displays a dedicated Not Found page
+    Fallback route — a dedicated Not Found page displayed for any unmatched path
   </li>
 </ul>
