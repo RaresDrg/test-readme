@@ -9,7 +9,7 @@
   <li>Styled Components</li>
 </ul>
 
-<h2>Deploy</h2>
+<h2>Deployment</h2>
 <ul>
   <li>
     Render — hosting for the frontend as a static site
@@ -25,7 +25,7 @@
 <h2>Setup</h2>
 <ul>
   <li>
-    Vite — fast project setup and optimized production builds 
+    Vite — fast project setup and optimized production builds
   </li>
   <li>
     React Compiler — automatic component optimization, reducing the need for manual memoization
@@ -44,5 +44,24 @@
   </li>
   <li>
     Vitest config — test runner setup with automatic mock cleanup for isolated tests
+  </li>
+</ul>
+
+<h2>Routing</h2>
+<ul>
+  <li>
+    The project runs as a Single Page Application, with React Router managing client-side navigation.
+  </li>
+  <li>
+    Restricted routes — pages available only to unauthenticated users, with a redirect guard sending authenticated users to the dashboard
+  </li>
+  <li>
+    Protected routes — pages available only to authenticated users, with a redirect guard sending unauthenticated users to the login page
+  </li>
+  <li>
+    Shared layout — common interface elements defined once and reused across pages
+  </li>
+  <li>
+    Fallback route — any unmatched path displays a dedicated Not Found page
   </li>
 </ul>
