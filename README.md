@@ -37,13 +37,13 @@
     TypeScript config — strict type-checking, with separate configs for the app, build tooling, and tests
   </li>
   <li>
-    ESLint config — recommended rules for catching common mistakes and keeping code consistent
+    ESLint config — linting rules for catching common mistakes and maintaining code consistency
   </li>
   <li>
-    Prettier — explicit formatting rules for a uniform code style across the codebase
+    Prettier — explicit formatting rules for a uniform style across the codebase
   </li>
   <li>
-    Vitest config — test runner setup with automatic mock cleanup for isolated tests
+    Vitest config — test runner setup with automatic mock cleanup between tests
   </li>
 </ul>
 
@@ -63,5 +63,27 @@
   </li>
   <li>
     Fallback route — a dedicated Not Found page displayed for any unmatched path
+  </li>
+</ul>
+
+<h2>State Management</h2>
+<ul>
+  <li>
+    Redux — application's global state centralized in a single store
+  </li>
+  <li>
+    Redux Toolkit — state divided into modular slices, with reduced boilerplate
+  </li>
+  <li>
+    Redux Persist — authentication state preserved across page reloads, keeping users logged in
+  </li>
+  <li>
+    State management is structured by domain, with a dedicated folder for each, holding separate files for slices, actions, and selectors.
+  </li>
+  <li>
+    Slices contain only synchronous reducers, while requests are handled separately without async thunks, keeping domain logic independent when updating multiple parts of the global state.
+  </li>
+  <li>
+    Selectors are accessed by name through a single custom hook, ensuring type-safe reads without components depending on the state structure.
   </li>
 </ul>
