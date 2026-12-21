@@ -87,3 +87,22 @@
     Selectors are accessed by name through a single custom hook, ensuring type-safe reads without components depending on the state structure.
   </li>
 </ul>
+
+<h2>API Layer</h2>
+<ul>   
+  <li>
+    The API Layer is built on a dedicated Axios client instance that centralizes all communication with the backend.
+  </li>
+  <li>
+    Backend calls are organized into typed, domain-specific services, keeping HTTP implementation details out of components.
+  </li>
+  <li>
+    The request interceptor looks for the session token in session storage and attaches it to the Authorization header as a Bearer token.
+  </li>
+  <li>
+    The response interceptor stores the session token when the server returns one, or triggers a forced logout when a 401 error occurs.
+  </li>
+  <li>
+    Session handling — the server issues HTTP-only cookies for secure authentication and assigns each browser tab a unique session identifier, ensuring a single active session per user and proper isolation across tabs.
+  </li>
+</ul>
