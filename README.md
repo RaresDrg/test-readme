@@ -68,7 +68,7 @@
     Global UI elements — modals, loaders, notifications — operate independently from the route-level rendering tree and are mounted through dedicated portal roots to prevent interference with the main layout
   </li>
   <li>
-    Error boundary — root-level fallback that turns an unexpected crash into a controlled experience by showing an error message and a reload button, instead of a blank screen
+    Error boundary — top-level fallback that turns an unexpected crash into a controlled experience by showing an error message and a reload button, instead of a blank screen
   </li>
 </ul>
 
