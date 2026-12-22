@@ -100,13 +100,13 @@
     Redux Persist — authentication state preserved across page reloads, keeping users logged in
   </li>
   <li>
-    State management is structured by domain, with a dedicated folder for each, holding separate files for slices, actions, and selectors.
+    State management is structured by domain, with a dedicated folder for each, holding separate files for slices, actions, and selectors
   </li>
   <li>
-    Slices contain only synchronous reducers, while requests are handled separately without async thunks, keeping domain logic independent when updating multiple parts of the global state.
+    Slices contain only synchronous reducers, while requests are handled separately without async thunks, keeping domain logic independent when updating multiple parts of the global state
   </li>
   <li>
-    Selectors are accessed by name through a single custom hook, ensuring type-safe reads without components depending on the state structure.
+    Selectors are accessed by name through a single custom hook, ensuring type-safe reads without components depending on the state structure
   </li>
 </ul>
 
@@ -116,13 +116,16 @@
     The API Layer is built on a dedicated Axios client instance that centralizes all communication with the backend
   </li>
   <li>
-    Backend calls are organized into typed, domain-specific services, keeping request construction out of components
+    Backend calls are organized into typed, domain-specific services, one for each area of the application
   </li>
   <li>
-    The request interceptor looks for the session token in session storage and attaches it to the Authorization header as a Bearer token
+    Components call these services through a single helper that can control the loading indicator, enforce a minimum display time to prevent flickering, and handle success or error through dedicated callbacks
   </li>
   <li>
-    The response interceptor stores the session token when the server returns one, or triggers a forced logout when a 401 error occurs
+    Request interceptor — looks for the session token in session storage and attaches it to the Authorization header as a Bearer token
+  </li>
+  <li>
+    Response interceptor — stores the session token when the server returns one, or triggers a forced logout when a 401 error occurs
   </li>
   <li>
     Session handling — the server issues HTTP-only cookies for secure authentication and assigns each browser tab a unique session identifier, ensuring a single active session per user and proper isolation across tabs
