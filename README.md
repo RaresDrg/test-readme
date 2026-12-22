@@ -47,10 +47,32 @@
   </li>
 </ul>
 
+<h2>Architecture</h2>
+<ul>
+  <li>
+    The architecture follows a modular structure with a clear separation of concerns across the application
+  </li>
+  <li>
+    Core layers are organized in responsibility-based folders, keeping related functionality logically separated
+  </li>
+  <li>
+    Barrel files centralize exports, providing consistent and straightforward access to modules within each layer
+  </li>
+  <li>
+    Root-level context providers share app-wide information, allowing components to access it without prop drilling
+  </li>
+  <li>
+    Cross-cutting logic lives in custom hooks and utility functions, making it reusable and easy to test
+  </li>
+  <li>
+    Global UI elements — modals, loaders, notifications — operate independently from the route-level rendering tree and are mounted through dedicated portal roots to prevent interference with the main layout
+  </li>
+</ul>
+
 <h2>Routing</h2>
 <ul>
   <li>
-    The project runs as a Single Page Application, with React Router managing client-side navigation.
+    The project runs as a Single Page Application, with React Router managing client-side navigation
   </li>
   <li>
     Restricted routes — pages available only to unauthenticated users, with a redirect guard sending authenticated users to the dashboard
@@ -91,18 +113,18 @@
 <h2>API Layer</h2>
 <ul>   
   <li>
-    The API Layer is built on a dedicated Axios client instance that centralizes all communication with the backend.
+    The API Layer is built on a dedicated Axios client instance that centralizes all communication with the backend
   </li>
   <li>
-    Backend calls are organized into typed, domain-specific services, keeping request construction out of components.
+    Backend calls are organized into typed, domain-specific services, keeping request construction out of components
   </li>
   <li>
-    The request interceptor looks for the session token in session storage and attaches it to the Authorization header as a Bearer token.
+    The request interceptor looks for the session token in session storage and attaches it to the Authorization header as a Bearer token
   </li>
   <li>
-    The response interceptor stores the session token when the server returns one, or triggers a forced logout when a 401 error occurs.
+    The response interceptor stores the session token when the server returns one, or triggers a forced logout when a 401 error occurs
   </li>
   <li>
-    Session handling — the server issues HTTP-only cookies for secure authentication and assigns each browser tab a unique session identifier, ensuring a single active session per user and proper isolation across tabs.
+    Session handling — the server issues HTTP-only cookies for secure authentication and assigns each browser tab a unique session identifier, ensuring a single active session per user and proper isolation across tabs
   </li>
 </ul>
