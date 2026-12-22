@@ -94,7 +94,7 @@
     The API Layer is built on a dedicated Axios client instance that centralizes all communication with the backend.
   </li>
   <li>
-    Backend calls are organized into typed, domain-specific services, keeping HTTP implementation details out of components.
+    Backend calls are organized into typed, domain-specific services, keeping request construction out of components.
   </li>
   <li>
     The request interceptor looks for the session token in session storage and attaches it to the Authorization header as a Bearer token.
