@@ -237,5 +237,16 @@
 
 <h2>Testing</h2>
 <ul>
-  <li></li>
+  <li>
+    Tooling — Vitest as the framework, React Testing Library for rendering components, user-event for reproducing real user interactions, and jsdom as the simulated browser environment
+  </li>
+  <li>
+    Unit tests — core application logic, including API communication, session handling, validation, state updates, and custom hooks, verified independently of the UI
+  </li>
+  <li>
+    Component tests — user-driven checks of interface behavior, covering form interactions, success and error feedback, submission states, and keyboard accessibility
+  </li>
+  <li>
+    Suite — 189 tests isolated from the backend and network, with mocks that reset automatically
+  </li>
 </ul>
